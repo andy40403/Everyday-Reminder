@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light">
+        <item name="android:windowBackground">@color/launch_bg</item>
+        <item name="android:textSelectHandleWindowStyle">@style/HandleLight</item>
+        <item name="android:colorControlNormal">@color/line</item>
+        <item name="android:colorControlActivated">@color/ink</item>
+        <item name="android:colorAccent">@color/ink</item>
+        <item name="android:statusBarColor">@color/launch_bg</item>
+        <item name="android:navigationBarColor">@color/launch_bg</item>
+        <item name="android:colorPrimary">@color/launch_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

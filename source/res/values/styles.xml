@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light">
+        <item name="android:windowBackground">@color/launch_bg</item>
+        <item name="android:textSelectHandleWindowStyle">@style/HandleLight</item>
+        <item name="android:colorControlNormal">@color/line</item>
+        <item name="android:colorControlActivated">@color/ink</item>
+        <item name="android:colorAccent">@color/ink</item>
+        <item name="android:statusBarColor">@color/launch_bg</item>
+        <item name="android:navigationBarColor">@color/launch_bg</item>
+        <item name="android:colorPrimary">@color/launch_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="ActionTheme" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+    <style name="MenuDark" parent="">
+        <item name="android:textColorPrimary">#ffe0e0e0</item>
+        <item name="android:panelBackground">#ff262626</item>
+        <item name="android:popupBackground">#ff262626</item>
+    </style>
+    <style name="MenuBlack" parent="">
+        <item name="android:textColorPrimary">#ffe0e0e0</item>
+        <item name="android:panelBackground">#ff000000</item>
+        <item name="android:popupBackground">#ff000000</item>
+    </style>
+    <style name="MenuLight" parent="">
+        <item name="android:textColorPrimary">#ff000000</item>
+        <item name="android:panelBackground">#ffffffff</item>
+        <item name="android:popupBackground">#ffffffff</item>
+    </style>
+    <style name="HandleLight" parent="">
+        <item name="android:textSelectHandleWindowStyle">@style/HandleWindowLight</item>
+        <item name="android:textSelectHandle">@drawable/handle_black</item>
+        <item name="android:textSelectHandleLeft">@drawable/handle_black</item>
+        <item name="android:textSelectHandleRight">@drawable/handle_black</item>
+    </style>
+    <style name="HandleDark" parent="">
+        <item name="android:textSelectHandleWindowStyle">@style/HandleWindowDark</item>
+        <item name="android:textSelectHandle">@drawable/handle_white</item>
+        <item name="android:textSelectHandleLeft">@drawable/handle_white</item>
+        <item name="android:textSelectHandleRight">@drawable/handle_white</item>
+    </style>
+    <style name="HandleWindowLight" parent="">
+        <item name="android:background">@null</item>
+    </style>
+    <style name="HandleWindowDark" parent="">
+        <item name="android:background">@null</item>
+    </style>
+</resources>

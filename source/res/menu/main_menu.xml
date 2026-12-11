@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/grp_top">
+        <item
+            android:id="@+id/menu_independent"
+            android:title="@string/str_independent_switch"
+            android:showAsAction="never">
+            <menu/>
+        </item>
+        <item
+            android:id="@+id/menu_edit"
+            android:title="@string/str_60"
+            android:showAsAction="never">
+            <menu/>
+        </item>
+    </group>
+    <group android:id="@+id/grp_appearance">
+        <item
+            android:id="@+id/menu_show_pkg"
+            android:title="@string/str_66"
+            android:checkable="true"
+            android:showAsAction="never"/>
+        <item
+            android:id="@+id/menu_refresh_icon"
+            android:title="@string/str_69"
+            android:showAsAction="never"/>
+    </group>
+    <group android:id="@+id/grp_other">
+        <item
+            android:id="@+id/menu_renotify"
+            android:title="@string/str_70"
+            android:checkable="true"
+            android:showAsAction="never"/>
+        <item
+            android:id="@+id/menu_about"
+            android:title="@string/str_43"
+            android:showAsAction="never"/>
+        <item
+            android:id="@+id/menu_close"
+            android:title="@string/str_log_pause_off"
+            android:showAsAction="never"/>
+    </group>
+</menu>

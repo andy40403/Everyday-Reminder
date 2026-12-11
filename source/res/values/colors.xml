@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream">#fbf6e4</color>
+    <color name="ink">#000000</color>
+    <color name="hint">#9e9e9e</color>
+    <color name="line">#bdb7a0</color>
+    <color name="icon_bg">#00000000</color>
+    <color name="favicon_border">#c9c9c9</color>
+    <color name="favicon_round1">#ffa000</color>
+    <color name="favicon_fail">#ff1744</color>
+    <color name="dark_bg">#121212</color>
+    <color name="launch_bg">#2a2728</color>
+    <color name="dark_text">#e0e0e0</color>
+</resources>
