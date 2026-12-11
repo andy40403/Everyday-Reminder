@@ -1,3 +1,5 @@
+[下載(download)最新版_v522](https://github.com/andy40403/Everyday-Reminder/raw/main/Everyday_v522.apk)
+
 ### 系統需求
 * Android 8.0 或更高版本
 
