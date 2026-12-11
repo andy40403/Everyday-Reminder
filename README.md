@@ -7,6 +7,7 @@
 ### 為什麼我不使用 release？
 因為我暫時不是很想用 :)
 
+---
 ### Requirements
 * Android 8.0 or higher
 
