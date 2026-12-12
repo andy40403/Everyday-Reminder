@@ -19,7 +19,7 @@ Because I just don't feel like using them right now :)
 
 ---
 <details>
-<summary>📷Screenshot (English version)</summary>
+### <summary>📷Screenshot (English version)</summary>
 
 <img width="30%" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/6d5cd005-8609-44a6-bd5d-35fa3ced6dd4" />
 <img width="30%" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/35a5579e-9fad-44e5-9d36-7b8a7890e4f8" />
@@ -30,7 +30,7 @@ Because I just don't feel like using them right now :)
 
 ---
 <details>
-<summary>📷螢幕截圖（中文版）</summary>
+### <summary>📷螢幕截圖（中文版）</summary>
 
 <img width="30%" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/fcdd13da-5c5a-4ddd-9545-cf8259a4fcd7" />
 <img width="30%" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/e082ba92-8154-44b3-a4b7-fe678166e923" />
