@@ -7,8 +7,7 @@ Android 8.0 或更高版本
 ### 支援的開啟目標
 * 網址模式 - 用瀏覽器開啟網址，可選擇要使用的瀏覽器(全局)。
 * 事件模式 - 每天都該做的事，例如伏地挺身之類的。
-* 應用程式 - 可打開特定應用程式，
-  若選擇瀏覽器類應用，可達成"使用特定瀏覽器開啟特定連結"
+* 應用程式 - 可打開特定應用程式。
 
 ### 📷 螢幕截圖（中文版）
 <details>
@@ -29,8 +28,7 @@ English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Indonesian, 
 ### Supported Open Targets
 * URL Mode - Opens a URL in a browser; you can select which browser to use (global setting).
 * Event Mode - Tasks you should do every day, such as push-ups.
-* App — Opens a specific app;
-  if you select a browser-type app, you can “open a specific link using a specific browser.”
+* App — Opens a specific app.
 
 ### 📷 Screenshot (English version)
 <details>
