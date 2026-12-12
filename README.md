@@ -7,6 +7,15 @@
 ### 為什麼我不使用 release？
 因為我暫時不是很想用 :)
 
+### 📷 螢幕截圖（中文版）
+<details>
+<summary>點此展開截圖</summary>
+<img width="30%" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/fcdd13da-5c5a-4ddd-9545-cf8259a4fcd7" />
+<img width="30%" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/e082ba92-8154-44b3-a4b7-fe678166e923" />
+<img width="30%" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/cafc31ce-7bf7-4482-83d7-e88bd5238963" />
+</details>
+
+
 ---
 ### Requirements
 * Android 8.0 or higher
@@ -17,24 +26,10 @@
 ### Why don't I use releases?
 Because I just don't feel like using them right now :)
 
----
+### 📷 Screenshot (English version)
 <details>
-### <summary>📷Screenshot (English version)</summary>
-
+<summary>Click to view screenshots</summary>
 <img width="30%" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/6d5cd005-8609-44a6-bd5d-35fa3ced6dd4" />
 <img width="30%" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/35a5579e-9fad-44e5-9d36-7b8a7890e4f8" />
 <img width="30%" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/6b970deb-c1e1-4424-9a84-9de058cae751" />
-
-
-</details>
-
----
-<details>
-### <summary>📷螢幕截圖（中文版）</summary>
-
-<img width="30%" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/fcdd13da-5c5a-4ddd-9545-cf8259a4fcd7" />
-<img width="30%" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/e082ba92-8154-44b3-a4b7-fe678166e923" />
-<img width="30%" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/cafc31ce-7bf7-4482-83d7-e88bd5238963" />
-
-
 </details>
