@@ -4,8 +4,11 @@ Android 8.0 或更高版本
 ### 支援語言
 繁體中文、簡體中文、日文、韓文、印尼文、英文、西班牙文、葡萄牙文、越南文、俄文
 
-### 為什麼我不使用 release？
-因為我暫時不是很想用 :)
+### 支援的開啟目標
+* 網址模式 - 用瀏覽器開啟網址，可選擇要使用的瀏覽器(全局)。
+* 事件模式 - 每天都該做的事，例如伏地挺身之類的。
+* 應用程式 - 可打開特定應用程式，
+  若選擇瀏覽器類應用，可達成"使用特定瀏覽器開啟特定連結"
 
 ### 📷 螢幕截圖（中文版）
 <details>
@@ -23,8 +26,11 @@ Android 8.0 or higher
 ### Supported Languages
 English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Indonesian, Spanish, Portuguese, Vietnamese, Russian
 
-### Why don't I use releases?
-Because I just don't feel like using them right now :)
+### Supported Open Targets
+* URL Mode - Opens a URL in a browser; you can select which browser to use (global setting).
+* Event Mode - Tasks you should do every day, such as push-ups.
+* App — Opens a specific app;
+  if you select a browser-type app, you can “open a specific link using a specific browser.”
 
 ### 📷 Screenshot (English version)
 <details>
