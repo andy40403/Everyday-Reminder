@@ -12,8 +12,8 @@ Android 8.0 或更高版本
 ### 📷 螢幕截圖（中文版）
 <details>
 <summary>點此展開截圖</summary>
-<img width="50%" alt="Everyday Android 應用程式主畫面與每日簽到清單" src="https://github.com/user-attachments/assets/fcdd13da-5c5a-4ddd-9545-cf8259a4fcd7" />
-<img width="50%" alt="Everyday Android 應用程式設定與主題選單" src="https://github.com/user-attachments/assets/e082ba92-8154-44b3-a4b7-fe678166e923" />
+<img width="45%" alt="Everyday Android 應用程式主畫面與每日簽到清單" src="https://github.com/user-attachments/assets/fcdd13da-5c5a-4ddd-9545-cf8259a4fcd7" />
+<img width="45%" alt="Everyday Android 應用程式設定與主題選單" src="https://github.com/user-attachments/assets/e082ba92-8154-44b3-a4b7-fe678166e923" />
 <img width="50%" alt="Everyday Android 應用程式系統通知提醒" src="https://github.com/user-attachments/assets/cafc31ce-7bf7-4482-83d7-e88bd5238963" />
 </details>
 
