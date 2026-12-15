@@ -40,4 +40,11 @@ English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Indonesian, 
 <img width="45%" alt="Everyday Android app main screen showing daily task list" src="https://github.com/user-attachments/assets/6d5cd005-8609-44a6-bd5d-35fa3ced6dd4" />
 <img width="45%" alt="Everyday Android app settings and theme menu" src="https://github.com/user-attachments/assets/35a5579e-9fad-44e5-9d36-7b8a7890e4f8" />
 <img width="45%" alt="Everyday Android app notification reminders" src="https://github.com/user-attachments/assets/6b970deb-c1e1-4424-9a84-9de058cae751" />
+<img width="45%" height="1448" alt="EN (1)" src="https://github.com/user-attachments/assets/bac89a71-3e13-4ebf-9a8a-b3e73e10c5fa" />
+<img width="45%" height="1448" alt="EN (2)" src="https://github.com/user-attachments/assets/07acb65d-ceeb-460a-928c-0da653f3b0b4" />
+<img width="45%" height="1448" alt="EN (3)" src="https://github.com/user-attachments/assets/9961c26b-bf5f-4b52-9f3f-acc50d510543" />
+<img width="45%" height="1448" alt="EN (4)" src="https://github.com/user-attachments/assets/f57473d0-f2cc-49d6-8f80-06af920c9aeb" />
+<img width="45%" height="1448" alt="EN (5)" src="https://github.com/user-attachments/assets/a8335f4e-6dff-47de-835d-125f81e5aee3" />
+<img width="45%" height="1448" alt="EN (6)" src="https://github.com/user-attachments/assets/610872e4-3efc-4cc0-a716-a0e622d22858" />
+<img width="45%" height="733" alt="EN (7)" src="https://github.com/user-attachments/assets/aeb7409e-c320-4df5-ae11-c3add99a0791" />  
 </details>
