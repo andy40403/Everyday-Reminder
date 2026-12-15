@@ -42,5 +42,6 @@ English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Indonesian, 
 <img width="45%" height="1448" alt="EN (4)" src="https://github.com/user-attachments/assets/8df0a836-bafc-406c-9458-af53d7cecc16" />
 <img width="45%" height="1448" alt="EN (5)" src="https://github.com/user-attachments/assets/4840f18d-b35a-4624-abac-aa632394429f" />
 <img width="45%" height="1448" alt="EN (6)" src="https://github.com/user-attachments/assets/dcedde77-1314-40c0-a442-53072f63b45c" />
-<img width="45%" height="733" alt="EN (7)" src="https://github.com/user-attachments/assets/f55b29b7-eace-412f-b08d-2cd8b2db99fb" />
+<img width="45%" height="733" alt="EN (7)" src="https://github.com/user-attachments/assets/f55b29b7-eace-412f-b08d-2cd8b2db99fb" /><br>
+In the screenshot of the notification, the text for the “Open” and “Completed” buttons hasn't been translated here, but they have actually been translated. Please forgive this error in the screenshot. Thank you.
 </details>
