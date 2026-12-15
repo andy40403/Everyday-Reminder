@@ -21,7 +21,6 @@ Android 8.0 或更高版本
 <img width="45%" height="730" alt="CH_TW (7)" src="https://github.com/user-attachments/assets/24c4a955-88a3-4c80-baf3-c869ab3163bd" />
 </details>
 
-
 ---
 ### Requirements
 Android 8.0 or higher
@@ -37,11 +36,11 @@ English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Indonesian, 
 ### 📷 Screenshot (English version)
 <details>
 <summary>Click to view screenshots</summary>
-<img width="45%" height="1448" alt="EN (1)" src="https://github.com/user-attachments/assets/bac89a71-3e13-4ebf-9a8a-b3e73e10c5fa" />
-<img width="45%" height="1448" alt="EN (2)" src="https://github.com/user-attachments/assets/07acb65d-ceeb-460a-928c-0da653f3b0b4" />
-<img width="45%" height="1448" alt="EN (3)" src="https://github.com/user-attachments/assets/9961c26b-bf5f-4b52-9f3f-acc50d510543" />
-<img width="45%" height="1448" alt="EN (4)" src="https://github.com/user-attachments/assets/f57473d0-f2cc-49d6-8f80-06af920c9aeb" />
-<img width="45%" height="1448" alt="EN (5)" src="https://github.com/user-attachments/assets/a8335f4e-6dff-47de-835d-125f81e5aee3" />
-<img width="45%" height="1448" alt="EN (6)" src="https://github.com/user-attachments/assets/610872e4-3efc-4cc0-a716-a0e622d22858" />
-<img width="45%" height="733" alt="EN (7)" src="https://github.com/user-attachments/assets/aeb7409e-c320-4df5-ae11-c3add99a0791" />  
+<img width="45%" height="1448" alt="EN (1)" src="https://github.com/user-attachments/assets/ff99dc89-beb0-4648-8a3c-724efb0ca666" />
+<img width="45%" height="1448" alt="EN (2)" src="https://github.com/user-attachments/assets/f6e02250-ba90-4229-bdad-a528cef06573" />
+<img width="45%" height="1448" alt="EN (3)" src="https://github.com/user-attachments/assets/9e131a0d-07de-44b0-8817-7e6f86a00e22" />
+<img width="45%" height="1448" alt="EN (4)" src="https://github.com/user-attachments/assets/8df0a836-bafc-406c-9458-af53d7cecc16" />
+<img width="45%" height="1448" alt="EN (5)" src="https://github.com/user-attachments/assets/4840f18d-b35a-4624-abac-aa632394429f" />
+<img width="45%" height="1448" alt="EN (6)" src="https://github.com/user-attachments/assets/dcedde77-1314-40c0-a442-53072f63b45c" />
+<img width="45%" height="733" alt="EN (7)" src="https://github.com/user-attachments/assets/f55b29b7-eace-412f-b08d-2cd8b2db99fb" />
 </details>
