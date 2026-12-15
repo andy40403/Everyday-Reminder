@@ -12,9 +12,13 @@ Android 8.0 或更高版本
 ### 📷 螢幕截圖（中文版）
 <details>
 <summary>點此展開截圖</summary>
-<img width="45%" alt="Everyday Android 應用程式主畫面與每日簽到清單" src="https://github.com/user-attachments/assets/fcdd13da-5c5a-4ddd-9545-cf8259a4fcd7" />
-<img width="45%" alt="Everyday Android 應用程式設定與主題選單" src="https://github.com/user-attachments/assets/e082ba92-8154-44b3-a4b7-fe678166e923" />
-<img width="45%" alt="Everyday Android 應用程式系統通知提醒" src="https://github.com/user-attachments/assets/cafc31ce-7bf7-4482-83d7-e88bd5238963" />
+<img width="45%" height="1448" alt="CH_TW (1)" src="https://github.com/user-attachments/assets/11e79c9e-6a5c-42cc-b637-474ee70d5bd9" />
+<img width="45%" height="1448" alt="CH_TW (2)" src="https://github.com/user-attachments/assets/bba1c33b-6a0a-4cc8-8f4b-1577eb45eba2" />
+<img width="45%" height="1448" alt="CH_TW (3)" src="https://github.com/user-attachments/assets/2c743a59-aad4-466d-9a7b-9feabbd86639" />
+<img width="45%" height="1448" alt="CH_TW (4)" src="https://github.com/user-attachments/assets/3cc5a684-8637-48d0-8d15-457decfe2a13" />
+<img width="45%" height="1448" alt="CH_TW (5)" src="https://github.com/user-attachments/assets/391a40ea-7639-435e-952d-f73a180d8f66" />
+<img width="45%" height="1448" alt="CH_TW (6)" src="https://github.com/user-attachments/assets/967861e4-56e3-4f45-a4ff-1110d493a3a8" />
+<img width="45%" height="730" alt="CH_TW (7)" src="https://github.com/user-attachments/assets/24c4a955-88a3-4c80-baf3-c869ab3163bd" />
 </details>
 
 
