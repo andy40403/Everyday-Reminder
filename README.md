@@ -2,7 +2,7 @@
 Android 8.0 或更高版本
 
 ### 支援語言
-繁體中文、簡體中文、日文、韓文、印尼文、英文、西班牙文、葡萄牙文、越南文、俄文
+繁體中文、簡體中文、日文、韓文、印尼文、英文、西班牙文、葡萄牙文、越南文、俄文、德文、法文、土耳其文、泰文
 
 ### 支援的開啟目標
 * 網址模式 - 用瀏覽器開啟網址，可選擇要使用的瀏覽器(全局)。
@@ -26,7 +26,7 @@ Android 8.0 或更高版本
 Android 8.0 or higher
 
 ### Supported Languages
-English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Indonesian, Spanish, Portuguese, Vietnamese, Russian
+English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Indonesian, Spanish, Portuguese, Vietnamese, Russian, German, French, Turkish, Thai
 
 ### Supported Open Targets
 * URL Mode - Opens a URL in a browser; you can select which browser to use (global setting).
